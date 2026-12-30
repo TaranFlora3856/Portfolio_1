@@ -227,6 +227,7 @@ export function parsePortfolio(sheets: SheetInput[], files: ContentFiles): Parse
         status: field("Status"),
         location: field("Location"),
         email: field("Email"),
+        phone: field("Phone"),
         links,
         photo: photo ? `images/${photo}` : null,
         resume: resume ?? null,

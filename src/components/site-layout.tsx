@@ -78,6 +78,13 @@ export function SiteFooter() {
         {profile.status && <p className="annotation mb-3 uppercase opacity-70">{profile.status}</p>}
         <h2 className="text-3xl font-bold sm:text-4xl">Get in touch</h2>
         {profile.email && <p className="mt-3 break-all text-lg opacity-85">{profile.email}</p>}
+        {profile.phone && (
+          <p className="mt-1 text-lg opacity-85">
+            <a href={`tel:${profile.phone.replace(/[^\d+]/g, "")}`} className="hover:underline">
+              {profile.phone}
+            </a>
+          </p>
+        )}
         <div className="mt-6">
           <ContactButtons inverted />
         </div>

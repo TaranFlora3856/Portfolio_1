@@ -29,6 +29,7 @@ export type Profile = {
   status: string;
   location: string;
   email: string;
+  phone: string;
   links: { label: string; url: string }[];
   photo: string | null;
   resume: string | null;

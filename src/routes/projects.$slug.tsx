@@ -58,10 +58,10 @@ function ProjectPage() {
   const previous = projects[index - 1];
   const next = projects[index + 1];
   const specs = [
-    { label: "My role", value: project.role },
     { label: "Year", value: project.year },
     { label: "Field", value: project.category },
     { label: "Result", value: project.result },
+    { label: "My role", value: project.role },
   ].filter((spec) => spec.value);
 
   return (
