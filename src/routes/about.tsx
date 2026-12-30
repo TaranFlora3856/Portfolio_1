@@ -35,18 +35,8 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 function About() {
   return (
     <div className="mx-auto max-w-4xl px-5 py-16 sm:px-8">
-      <div className="flex flex-col-reverse gap-10 md:flex-row md:items-start">
-        <div className="min-w-0 flex-1">
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">About me</h1>
-          <div className="mt-6 space-y-4 text-lg leading-relaxed">
-            {profile.about.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
-            ))}
-          </div>
-          <div className="mt-8">
-            <ContactButtons />
-          </div>
-        </div>
+      <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">About me</h1>
+      <div className="mt-8 flex flex-col gap-8 md:flex-row md:items-start">
         {profile.photo && (
           <img
             src={profile.photo}
@@ -55,6 +45,16 @@ function About() {
             className="aspect-[4/5] w-56 shrink-0 border border-foreground/80 object-cover"
           />
         )}
+        <div className="min-w-0 flex-1">
+          <div className="space-y-4 text-lg leading-relaxed">
+            {[...profile.about, ...profile.blurb].map((paragraph, i) => (
+              <p key={i}>{paragraph}</p>
+            ))}
+          </div>
+          <div className="mt-8">
+            <ContactButtons />
+          </div>
+        </div>
       </div>
 
       {skills.length > 0 && (

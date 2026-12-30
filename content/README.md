@@ -6,7 +6,8 @@ Everything on the site comes from this folder. You never need to touch the code.
 | --- | --- |
 | Any text, projects, skills, experience | Edit `portfolio.xlsx` |
 | A project's photos | Add or remove files in `images/<photo folder>/` |
-| Your own photo | Add `images/profile.jpg` |
+| Your photo on the About page | Replace `images/profile.jpg` |
+| The short text beside your photo | Edit the **Blurb** row in the **Profile** tab |
 | Add a résumé button | Add `resume.pdf` next to the spreadsheet |
 
 ## Editing on GitHub

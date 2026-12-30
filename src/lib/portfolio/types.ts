@@ -24,6 +24,8 @@ export type Profile = {
   title: string;
   headline: string;
   about: string[];
+  /** Short text shown beside your photo on the About page only. */
+  blurb: string[];
   status: string;
   location: string;
   email: string;

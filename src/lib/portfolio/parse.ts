@@ -223,6 +223,7 @@ export function parsePortfolio(sheets: SheetInput[], files: ContentFiles): Parse
         title: field("Title"),
         headline: field("Headline") || field("Title") || name,
         about: paragraphs(field("About")),
+        blurb: paragraphs(field("Blurb")),
         status: field("Status"),
         location: field("Location"),
         email: field("Email"),
