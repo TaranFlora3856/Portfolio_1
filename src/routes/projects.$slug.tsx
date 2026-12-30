@@ -139,14 +139,20 @@ function ProjectPage() {
       </div>
 
       {gallery.length > 0 && (
-        <div className="mt-14 grid gap-8 md:grid-cols-2">
+        <div
+          className={
+            gallery.length > 1
+              ? "mt-14 grid grid-cols-2 items-start gap-4 lg:grid-cols-4"
+              : "mt-14 grid gap-8 md:grid-cols-2"
+          }
+        >
           {gallery.map((image, i) => (
             <figure key={image.src} className="border border-foreground/80 bg-card">
               <img
                 src={image.src}
                 alt={`${project.name}: ${image.caption || `photo ${i + 2}`}`}
                 loading="lazy"
-                className="w-full"
+                className={gallery.length > 1 ? "aspect-[3/2] w-full object-cover" : "w-full"}
               />
               {image.caption && (
                 <figcaption className="annotation border-t border-foreground/80 px-4 py-2">
